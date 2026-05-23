@@ -1,0 +1,8 @@
+[phases.setup]
+nixPkgs = ['nodejs', 'jdk17', 'maven', 'gradle_8', 'unzip']
+
+[phases.build]
+cmds = ['npm install']
+
+[start]
+cmd = 'node server.js'
